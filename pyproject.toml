@@ -1,0 +1,16 @@
+[project]
+name = "items-list"
+version = "1.0.0"
+description = "Offline picture dictionary of voxel items."
+requires-python = ">=3.11"
+dependencies = ["PySide6>=6.6"]
+
+[project.scripts]
+items-list = "items_list.__main__:main"
+items-list-convert = "items_list.convert:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+items_list = ["assets/*"]
